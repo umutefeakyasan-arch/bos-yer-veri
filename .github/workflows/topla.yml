@@ -15,9 +15,14 @@ concurrency:
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 5
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
+      - name: Baglanti testi
+        continue-on-error: true
+        run: |
+          getent hosts api.ibb.gov.tr || echo "DNS cozumlenemedi"
+          curl -sS -m 40 -o /dev/null -A "Mozilla/5.0" -w "HTTP %{http_code}, sure %{time_total}s\n" https://api.ibb.gov.tr/ispark/Park || echo "curl cikis kodu: $?"
       - name: Veriyi cek
         run: python3 topla.py
       - name: Kaydet
