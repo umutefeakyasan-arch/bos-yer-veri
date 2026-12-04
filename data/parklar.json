@@ -1,0 +1,2117 @@
+[
+    {
+        "id":  36,
+        "ad":  "Şakayık Sokak 4",
+        "lat":  "41.0518",
+        "lng":  "28.9936",
+        "kapasite":  20,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  157,
+        "ad":  "Ihlamur Dere Caddesi 4",
+        "lat":  "41.047",
+        "lng":  "29.0023",
+        "kapasite":  27,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  220,
+        "ad":  "Levent Hamidiye",
+        "lat":  "41.0861",
+        "lng":  "29.0076",
+        "kapasite":  100,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  248,
+        "ad":  "Pendik Yenimahalle Açık 2 Otoparkı",
+        "lat":  "40.864",
+        "lng":  "29.2723",
+        "kapasite":  124,
+        "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  297,
+        "ad":  "Perşembe Pazarı 1",
+        "lat":  "41.0252",
+        "lng":  "28.9693",
+        "kapasite":  32,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  315,
+        "ad":  "Yeşilyurt Çarşı 1",
+        "lat":  "40.9643",
+        "lng":  "28.8379",
+        "kapasite":  50,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  377,
+        "ad":  "Hızır Külhani Sokak",
+        "lat":  "41.0202",
+        "lng":  "28.9605",
+        "kapasite":  32,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  415,
+        "ad":  "Ragıp Gümüşpala Camii Önü 1",
+        "lat":  "41.0211",
+        "lng":  "28.9627",
+        "kapasite":  35,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  459,
+        "ad":  "Yalı Köşkü Caddesi 1",
+        "lat":  "41.0163",
+        "lng":  "28.9759",
+        "kapasite":  61,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  502,
+        "ad":  "Çınar Açık Otoparkı",
+        "lat":  "41.0853",
+        "lng":  "29.0088",
+        "kapasite":  65,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  507,
+        "ad":  "Kabasakal Medrese Önü",
+        "lat":  "41.0062",
+        "lng":  "28.9789",
+        "kapasite":  65,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  537,
+        "ad":  "Cihannuma Yol Üstü 3",
+        "lat":  "41.0459",
+        "lng":  "29.0087",
+        "kapasite":  33,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  539,
+        "ad":  "Cihannuma Yol Üstü 5",
+        "lat":  "41.0489",
+        "lng":  "29.0094",
+        "kapasite":  24,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  540,
+        "ad":  "Cihannuma Yol Üstü 6",
+        "lat":  "41.0455",
+        "lng":  "29.0088",
+        "kapasite":  35,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  569,
+        "ad":  "Oda Kule Önü 1",
+        "lat":  "41.0322",
+        "lng":  "28.9751",
+        "kapasite":  24,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  572,
+        "ad":  "Ortaköy Portakal Yokuşu 1",
+        "lat":  "41.0503",
+        "lng":  "29.0261",
+        "kapasite":  15,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  589,
+        "ad":  "Su Terazisi Sokak",
+        "lat":  "41.0046",
+        "lng":  "28.9727",
+        "kapasite":  22,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  595,
+        "ad":  "Dostluk Yurdu 1",
+        "lat":  "41.0071",
+        "lng":  "28.973",
+        "kapasite":  33,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  597,
+        "ad":  "Pierre Loti Caddesi 3",
+        "lat":  "41.0069",
+        "lng":  "28.9711",
+        "kapasite":  36,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  758,
+        "ad":  "Arap Camii Açık Otoparkı",
+        "lat":  "41.0227",
+        "lng":  "28.9723",
+        "kapasite":  30,
+        "ilce":  "BEYOĞLU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  777,
+        "ad":  "Çırağan Sarayı Yol Üstü 1",
+        "lat":  "41.0448",
+        "lng":  "29.0165",
+        "kapasite":  40,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  778,
+        "ad":  "Çırağan Sarayı Yol Üstü 2",
+        "lat":  "41.0445",
+        "lng":  "29.0156",
+        "kapasite":  40,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  782,
+        "ad":  "Cihangir Caddesi 2",
+        "lat":  "41.0319",
+        "lng":  "28.9862",
+        "kapasite":  70,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  828,
+        "ad":  "Akdeniz Caddesi 4",
+        "lat":  "41.0175",
+        "lng":  "28.9435",
+        "kapasite":  27,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  974,
+        "ad":  "Yeşilköy Marina 1",
+        "lat":  "40.9576",
+        "lng":  "28.8233",
+        "kapasite":  145,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  991,
+        "ad":  "Yeşilköy İstasyon Caddesi 5",
+        "lat":  "40.9603",
+        "lng":  "28.8237",
+        "kapasite":  50,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  994,
+        "ad":  "Yeşilköy İstasyon Caddesi 7",
+        "lat":  "40.9587",
+        "lng":  "28.8221",
+        "kapasite":  40,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1005,
+        "ad":  "Florya Havuzlu Bahçe",
+        "lat":  "40.9764",
+        "lng":  "28.7908",
+        "kapasite":  135,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1039,
+        "ad":  "Öğretmen Evi",
+        "lat":  "40.9723",
+        "lng":  "28.714",
+        "kapasite":  80,
+        "ilce":  "AVCILAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1088,
+        "ad":  "Avcılar İdo",
+        "lat":  "40.9712",
+        "lng":  "28.7185",
+        "kapasite":  270,
+        "ilce":  "AVCILAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1104,
+        "ad":  "Balmumcu Katlı Otoparkı",
+        "lat":  "41.0636",
+        "lng":  "29.0109",
+        "kapasite":  400,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1105,
+        "ad":  "Kartal İdo Açık Otoparkı",
+        "lat":  "40.8874",
+        "lng":  "29.1881",
+        "kapasite":  90,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1127,
+        "ad":  "İshakpaşa Caddesi",
+        "lat":  "41.0079",
+        "lng":  "28.9814",
+        "kapasite":  200,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1133,
+        "ad":  "Yıldız Korusu",
+        "lat":  "41.0514",
+        "lng":  "29.0165",
+        "kapasite":  500,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1138,
+        "ad":  "Levent Metro Yer Altı Otoparkı",
+        "lat":  "41.0811",
+        "lng":  "29.0105",
+        "kapasite":  100,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1189,
+        "ad":  "İçerenköy Sebze Meyve Hali Otoparkı",
+        "lat":  "40.9766",
+        "lng":  "29.1044",
+        "kapasite":  600,
+        "ilce":  "ATAŞEHİR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1192,
+        "ad":  "Büyükçamlıca Korusu Sosyal Tesisleri Önü",
+        "lat":  "41.0264",
+        "lng":  "29.0698",
+        "kapasite":  204,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1206,
+        "ad":  "Kutlugün Sokak 2",
+        "lat":  "41.0061",
+        "lng":  "28.9801",
+        "kapasite":  200,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1298,
+        "ad":  "Çengelköy Açık Otoparkı",
+        "lat":  "41.0484",
+        "lng":  "29.0533",
+        "kapasite":  500,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1303,
+        "ad":  "Seyrantepe Katlı (Arena Karşısı) 1",
+        "lat":  "41.101",
+        "lng":  "28.9961",
+        "kapasite":  1897,
+        "ilce":  "KAĞITHANE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1328,
+        "ad":  "Eski Salı Pazarı",
+        "lat":  "40.9904",
+        "lng":  "29.0338",
+        "kapasite":  760,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1343,
+        "ad":  "Ortaköy Açık Otoparkı",
+        "lat":  "41.0504",
+        "lng":  "29.0326",
+        "kapasite":  170,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1376,
+        "ad":  "Mercan Açık",
+        "lat":  "41.0136",
+        "lng":  "28.9669",
+        "kapasite":  130,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1409,
+        "ad":  "Gedikpaşa Katlı Otoparkı",
+        "lat":  "41.0073",
+        "lng":  "28.9633",
+        "kapasite":  233,
+        "ilce":  "FATİH",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1423,
+        "ad":  "Güneş Plajı 1",
+        "lat":  "40.9712",
+        "lng":  "28.79",
+        "kapasite":  250,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1446,
+        "ad":  "Harbiye Zemin Altı Otoparkı",
+        "lat":  "41.0408",
+        "lng":  "28.9869",
+        "kapasite":  142,
+        "ilce":  "BEYOĞLU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1447,
+        "ad":  "Kadıköy İski Açık Otoparkı",
+        "lat":  "40.9874",
+        "lng":  "29.0207",
+        "kapasite":  124,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1452,
+        "ad":  "Kalamış Açık Otoparkı",
+        "lat":  "40.9687",
+        "lng":  "29.0363",
+        "kapasite":  173,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1455,
+        "ad":  "Bostancı Açık",
+        "lat":  "40.9523",
+        "lng":  "29.0902",
+        "kapasite":  394,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1456,
+        "ad":  "Bostancı Sahil-Cep Açık Otoparkı",
+        "lat":  "40.9545",
+        "lng":  "29.0885",
+        "kapasite":  192,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1461,
+        "ad":  "Güneş Plajı 2",
+        "lat":  "40.9692",
+        "lng":  "28.7951",
+        "kapasite":  135,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1465,
+        "ad":  "Bakırköy İdo Açık Otoparkı",
+        "lat":  "40.9739",
+        "lng":  "28.8761",
+        "kapasite":  160,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1466,
+        "ad":  "Pendik Katlı Otoparkı",
+        "lat":  "40.8789",
+        "lng":  "29.2342",
+        "kapasite":  120,
+        "ilce":  "PENDİK",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1467,
+        "ad":  "Cihangir Katlı Otoparkı",
+        "lat":  "41.0318",
+        "lng":  "28.9858",
+        "kapasite":  350,
+        "ilce":  "BEYOĞLU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1468,
+        "ad":  "Ümraniye Katlı Otoparkı",
+        "lat":  "41.0261",
+        "lng":  "29.0953",
+        "kapasite":  665,
+        "ilce":  "ÜMRANİYE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1469,
+        "ad":  "Şehit Volkan Duysak Katlı Otoparkı",
+        "lat":  "40.9968",
+        "lng":  "28.9039",
+        "kapasite":  1000,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1470,
+        "ad":  "Haldun Alagaş Katlı Otoparkı",
+        "lat":  "41.0262",
+        "lng":  "29.1052",
+        "kapasite":  197,
+        "ilce":  "ÜMRANİYE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1471,
+        "ad":  "Mevlana Yer Altı Otoparkı",
+        "lat":  "41.0072",
+        "lng":  "28.9049",
+        "kapasite":  1000,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1472,
+        "ad":  "Merter Katlı Otoparkı",
+        "lat":  "41.0092",
+        "lng":  "28.8874",
+        "kapasite":  1000,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1474,
+        "ad":  "Kartal Hasan Doğan Spor Kompleksi",
+        "lat":  "40.8918",
+        "lng":  "29.1897",
+        "kapasite":  773,
+        "ilce":  "KARTAL",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1475,
+        "ad":  "Fatih Katlı Otoparkı",
+        "lat":  "41.0198",
+        "lng":  "28.9396",
+        "kapasite":  118,
+        "ilce":  "FATİH",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1478,
+        "ad":  "Suadiye Cep Açık Otoparkı",
+        "lat":  "40.9586",
+        "lng":  "29.0732",
+        "kapasite":  130,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1486,
+        "ad":  "Siyavuşpaşa Yer Altı Otoparkı",
+        "lat":  "40.9965",
+        "lng":  "28.8532",
+        "kapasite":  155,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1487,
+        "ad":  "Vatan Caddesi PD Açık Otoparkı",
+        "lat":  "41.0157",
+        "lng":  "28.9405",
+        "kapasite":  397,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1503,
+        "ad":  "Cadde Bostan Açık Otoparkı",
+        "lat":  "40.9636",
+        "lng":  "29.0675",
+        "kapasite":  66,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1505,
+        "ad":  "Dünya Sağlık Sokak 1",
+        "lat":  "41.0352",
+        "lng":  "28.988",
+        "kapasite":  50,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1522,
+        "ad":  "Ebu Suut Caddesi 1",
+        "lat":  "41.0128",
+        "lng":  "28.9766",
+        "kapasite":  35,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1525,
+        "ad":  "Hacıosman Metro Yer Altı Otoparkı",
+        "lat":  "41.14",
+        "lng":  "29.0306",
+        "kapasite":  422,
+        "ilce":  "SARIYER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1528,
+        "ad":  "Kore Şehitleri Caddesi - Yüzbaşı Kaya Aldağon Sokak 1",
+        "lat":  "41.0719",
+        "lng":  "29.0139",
+        "kapasite":  40,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1529,
+        "ad":  "Kore Şehitleri Caddesi - Yüzbaşı Kaya Aldağon Sokak 2",
+        "lat":  "41.0723",
+        "lng":  "29.0134",
+        "kapasite":  40,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1546,
+        "ad":  "Menekşe Plajı Açık Otoparkı",
+        "lat":  "40.9761",
+        "lng":  "28.7766",
+        "kapasite":  200,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1550,
+        "ad":  "Kartal Sahil Açık Otoparkı",
+        "lat":  "40.8875",
+        "lng":  "29.1901",
+        "kapasite":  75,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1568,
+        "ad":  "Mete Caddesi 1",
+        "lat":  "41.0382",
+        "lng":  "28.9879",
+        "kapasite":  18,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1591,
+        "ad":  "Feshane PD Açık Otoparkı",
+        "lat":  "41.0463",
+        "lng":  "28.9378",
+        "kapasite":  200,
+        "ilce":  "EYÜP",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1595,
+        "ad":  "Sabiha Gökçen Açık Otoparkı",
+        "lat":  "40.925",
+        "lng":  "29.308",
+        "kapasite":  1056,
+        "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1599,
+        "ad":  "Maslak Açık Otoparkı",
+        "lat":  "41.1166",
+        "lng":  "29.024",
+        "kapasite":  150,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1621,
+        "ad":  "Veteriner Hilmi Sokak Yol Üstü 1",
+        "lat":  "41.0603",
+        "lng":  "28.9892",
+        "kapasite":  20,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1653,
+        "ad":  "Deniz Feneri Otoparkı",
+        "lat":  "41.0019",
+        "lng":  "28.9773",
+        "kapasite":  175,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1655,
+        "ad":  "Kadıköy Metro Açık Otoparkı",
+        "lat":  "40.9899",
+        "lng":  "29.0217",
+        "kapasite":  74,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1663,
+        "ad":  "Akasyalı Sokak Tenis Kulubü Önü 2",
+        "lat":  "41.0867",
+        "lng":  "29.0109",
+        "kapasite":  45,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1704,
+        "ad":  "Gazi Umur Paşa Sokak 5",
+        "lat":  "41.0589",
+        "lng":  "29.0114",
+        "kapasite":  45,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1730,
+        "ad":  "Sütlüce Miniatürk Yanı",
+        "lat":  "41.057",
+        "lng":  "28.95",
+        "kapasite":  320,
+        "ilce":  "BEYOĞLU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1751,
+        "ad":  "4.Levent PD Açık Otoparkı",
+        "lat":  "41.0836",
+        "lng":  "29.0081",
+        "kapasite":  236,
+        "ilce":  "KAĞITHANE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1797,
+        "ad":  "Ataköy Atrium AVM",
+        "lat":  "40.9881",
+        "lng":  "28.8459",
+        "kapasite":  250,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1811,
+        "ad":  "Ulu Camii Açık Otoparkı",
+        "lat":  "40.9982",
+        "lng":  "28.8499",
+        "kapasite":  150,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1859,
+        "ad":  "Maçka Katlı Otoparkı",
+        "lat":  "41.0484",
+        "lng":  "28.9903",
+        "kapasite":  508,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1879,
+        "ad":  "Gülsuyu Metro PD Yer Altı Otoparkı",
+        "lat":  "40.9237",
+        "lng":  "29.1548",
+        "kapasite":  76,
+        "ilce":  "MALTEPE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1900,
+        "ad":  "Ragıp Gümüşpala Cad.(Sobacılar Önü)",
+        "lat":  "41.0181",
+        "lng":  "28.969",
+        "kapasite":  40,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1912,
+        "ad":  "Alibeyköy Cep Otogarı Otobüs Otoparkı",
+        "lat":  "41.0875",
+        "lng":  "28.9449",
+        "kapasite":  5000,
+        "ilce":  "EYÜP",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1913,
+        "ad":  "Alibeyköy Cep Otogarı Açık Otoparkı",
+        "lat":  "41.0879",
+        "lng":  "28.9446",
+        "kapasite":  116,
+        "ilce":  "EYÜP",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1929,
+        "ad":  "Üsküdar Ünalan Açık Otoparkı",
+        "lat":  "40.9979",
+        "lng":  "29.0604",
+        "kapasite":  180,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1958,
+        "ad":  "Soğanlık Metro PD Açık Otoparkı",
+        "lat":  "40.9131",
+        "lng":  "29.1925",
+        "kapasite":  898,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1960,
+        "ad":  "Kazlıçeşme Marmaray Açık Otoparkı",
+        "lat":  "40.9922",
+        "lng":  "28.917",
+        "kapasite":  700,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1963,
+        "ad":  "Aras Sokak 1",
+        "lat":  "41.0226",
+        "lng":  "28.622",
+        "kapasite":  60,
+        "ilce":  "BÜYÜKÇEKMECE",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1987,
+        "ad":  "Haznedar Yer Altı Otoparkı",
+        "lat":  "41.0083",
+        "lng":  "28.8729",
+        "kapasite":  540,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  1988,
+        "ad":  "Orhangazi Şehir Parkı PD Açık Otoparkı",
+        "lat":  "40.9313",
+        "lng":  "29.1161",
+        "kapasite":  5022,
+        "ilce":  "MALTEPE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  1993,
+        "ad":  "Tuzla İdo",
+        "lat":  "40.8149",
+        "lng":  "29.3039",
+        "kapasite":  300,
+        "ilce":  "TUZLA",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2030,
+        "ad":  "Dalyan Açık Otoparkı",
+        "lat":  "40.9632",
+        "lng":  "29.0651",
+        "kapasite":  92,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2036,
+        "ad":  "Yenikapı Marmaray Küçük Otoparkı",
+        "lat":  "41.0064",
+        "lng":  "28.9504",
+        "kapasite":  200,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2037,
+        "ad":  "Yenikapı Marmaray Büyük Otoparkı",
+        "lat":  "41.0057",
+        "lng":  "28.9505",
+        "kapasite":  324,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2053,
+        "ad":  "Bayrampaşa Muratpaşa Yer Altı Otoparkı",
+        "lat":  "41.047",
+        "lng":  "28.9082",
+        "kapasite":  300,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2088,
+        "ad":  "Süleyman Seba Caddesi 5",
+        "lat":  "41.0432",
+        "lng":  "28.9978",
+        "kapasite":  40,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  2089,
+        "ad":  "Süleyman Seba Caddesi 6",
+        "lat":  "41.0435",
+        "lng":  "28.9967",
+        "kapasite":  11,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  2100,
+        "ad":  "Matbaacılar Sitesi Yanı",
+        "lat":  "41.0234",
+        "lng":  "28.9187",
+        "kapasite":  250,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2146,
+        "ad":  "Maltepe Süreyyapaşa Çarşısı Açık Otoparkı",
+        "lat":  "40.9274",
+        "lng":  "29.1225",
+        "kapasite":  156,
+        "ilce":  "MALTEPE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2147,
+        "ad":  "EGS Blokları Açık Otoparkı",
+        "lat":  "40.9863",
+        "lng":  "28.8354",
+        "kapasite":  350,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2150,
+        "ad":  "Bostancı Vergi Dairesi Açık Otoparkı",
+        "lat":  "40.9625",
+        "lng":  "29.1083",
+        "kapasite":  155,
+        "ilce":  "ATAŞEHİR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2164,
+        "ad":  "Darüşşafaka Yeraltı Otoparkı",
+        "lat":  "41.1292",
+        "lng":  "29.0252",
+        "kapasite":  150,
+        "ilce":  "SARIYER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2175,
+        "ad":  "Yenikapı Spor ve Kültür Merkezi PD Açık Otoparkı",
+        "lat":  "41.0006",
+        "lng":  "28.9519",
+        "kapasite":  4023,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2201,
+        "ad":  "Beykoz Pazar Yeri Açık Otoparkı",
+        "lat":  "41.1401",
+        "lng":  "29.0863",
+        "kapasite":  1000,
+        "ilce":  "BEYKOZ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2207,
+        "ad":  "Cengiz Topel Yer Altı Katlı Otoparkı",
+        "lat":  "41.0588",
+        "lng":  "28.8643",
+        "kapasite":  144,
+        "ilce":  "ESENLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2215,
+        "ad":  "Fatih Çeşmesi Tabiat Parkı Otoparkı",
+        "lat":  "41.1686",
+        "lng":  "28.9448",
+        "kapasite":  250,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2216,
+        "ad":  "Gürpınar Balık Hali Otoparkı",
+        "lat":  "40.9663",
+        "lng":  "28.6019",
+        "kapasite":  1000,
+        "ilce":  "BEYLİKDÜZÜ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2228,
+        "ad":  "Çırpıcı Sosyal Tesisler",
+        "lat":  "41",
+        "lng":  "28.8926",
+        "kapasite":  128,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2237,
+        "ad":  "Dragos Sosyal Tesisleri",
+        "lat":  "40.9017",
+        "lng":  "29.1458",
+        "kapasite":  100,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2238,
+        "ad":  "Florya Sosyal Tesisleri",
+        "lat":  "40.9614",
+        "lng":  "28.8091",
+        "kapasite":  1074,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2242,
+        "ad":  "Gözdağı Sosyal Tesisler  Açık Otoparkı",
+        "lat":  "40.893",
+        "lng":  "29.2538",
+        "kapasite":  300,
+        "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2273,
+        "ad":  "Beykoz Sosyal Tesisleri",
+        "lat":  "41.1143",
+        "lng":  "29.0888",
+        "kapasite":  130,
+        "ilce":  "BEYKOZ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2287,
+        "ad":  "Fatih Akşemsettin Caddesi 1",
+        "lat":  "41.0221",
+        "lng":  "28.9446",
+        "kapasite":  23,
+        "ilce":  "FATİH",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  2307,
+        "ad":  "Ressam Halim Sokak PD Açık Otoparkı",
+        "lat":  "40.9967",
+        "lng":  "28.8641",
+        "kapasite":  120,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2332,
+        "ad":  "Haydarpaşa Katlı Otoparkı",
+        "lat":  "41.0048",
+        "lng":  "29.0251",
+        "kapasite":  840,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2335,
+        "ad":  "Maçka Açık Otoparkı",
+        "lat":  "41.046",
+        "lng":  "28.9908",
+        "kapasite":  75,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2338,
+        "ad":  "19 Mayıs Açık",
+        "lat":  "41.0563",
+        "lng":  "28.9941",
+        "kapasite":  65,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2345,
+        "ad":  "Üsküdar Uzunçayır PD Açık Otoparkı",
+        "lat":  "40.9988",
+        "lng":  "29.0577",
+        "kapasite":  105,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2350,
+        "ad":  "Bayrampaşa Adapark Katlı Otoparkı",
+        "lat":  "41.0647",
+        "lng":  "28.8875",
+        "kapasite":  650,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2366,
+        "ad":  "Esenler Adem Baştürk Kültür Merkezi Katlı",
+        "lat":  "41.039",
+        "lng":  "28.8846",
+        "kapasite":  460,
+        "ilce":  "ESENLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2372,
+        "ad":  "Sultanbeyli Kent Meydanı Zemin Altı Otoparkı",
+        "lat":  "40.9667",
+        "lng":  "29.2667",
+        "kapasite":  300,
+        "ilce":  "SULTANBEYLİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2375,
+        "ad":  "Merter Metro PD Zeminaltı Otoparkı",
+        "lat":  "41.0037",
+        "lng":  "28.8897",
+        "kapasite":  242,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2385,
+        "ad":  "Şehremini Açık Otoparkı 1",
+        "lat":  "41.0135",
+        "lng":  "28.9333",
+        "kapasite":  60,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2391,
+        "ad":  "Süleymaniye Cami Altı Açık Otoparkı",
+        "lat":  "41.0158",
+        "lng":  "28.961",
+        "kapasite":  250,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2406,
+        "ad":  "Şişli Zemin Altı Otoparkı",
+        "lat":  "41.0641",
+        "lng":  "28.9992",
+        "kapasite":  581,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2410,
+        "ad":  "Sultangazi Zemin Altı Otoparkı",
+        "lat":  "41.0944",
+        "lng":  "28.8649",
+        "kapasite":  104,
+        "ilce":  "SULTANGAZİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2428,
+        "ad":  "Bayrampaşa Yenidoğan Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.0395",
+        "lng":  "28.9088",
+        "kapasite":  120,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2430,
+        "ad":  "İspark West İstanbul Marina Açık Otoparkı",
+        "lat":  "40.9639",
+        "lng":  "28.6591",
+        "kapasite":  1600,
+        "ilce":  "BEYLİKDÜZÜ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2434,
+        "ad":  "Pendik Sahil İdo",
+        "lat":  "40.8755",
+        "lng":  "29.2369",
+        "kapasite":  100,
+        "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2439,
+        "ad":  "Şirinevler Meydan Zeminaltı Otoparkı",
+        "lat":  "40.9925",
+        "lng":  "28.8496",
+        "kapasite":  367,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2441,
+        "ad":  "Yalı Açık Otoparkı",
+        "lat":  "40.9095",
+        "lng":  "29.137",
+        "kapasite":  85,
+        "ilce":  "MALTEPE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2449,
+        "ad":  "Kozyatağı Sebze-Meyve Hali",
+        "lat":  "40.9787",
+        "lng":  "29.1029",
+        "kapasite":  1500,
+        "ilce":  "ATAŞEHİR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2452,
+        "ad":  "Acıbadem Açık Otoparkı",
+        "lat":  "41.0157",
+        "lng":  "29.0574",
+        "kapasite":  100,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2455,
+        "ad":  "Azerbaycan Dostluk Parkı Zemin Altı Otoparkı",
+        "lat":  "41.0444",
+        "lng":  "28.854",
+        "kapasite":  400,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2468,
+        "ad":  "Bebek Açık",
+        "lat":  "41.077",
+        "lng":  "29.0434",
+        "kapasite":  30,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2554,
+        "ad":  "Küçükçekmece Fevzi Çakmak Meydanı Zemin Altı Otoparkı",
+        "lat":  "41.0076",
+        "lng":  "28.7927",
+        "kapasite":  1000,
+        "ilce":  "KÜÇÜKÇEKMECE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2556,
+        "ad":  "Muallim Naci Açık Otoparkı",
+        "lat":  "41.0561",
+        "lng":  "29.0342",
+        "kapasite":  35,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2562,
+        "ad":  "Alibeyköy Yeşiltepe Zemin Altı Otoparkı",
+        "lat":  "41.0797",
+        "lng":  "28.938",
+        "kapasite":  159,
+        "ilce":  "EYÜP",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2576,
+        "ad":  "Bağcılar Demirkapı Zemin Altı Otoparkı",
+        "lat":  "41.0499",
+        "lng":  "28.8327",
+        "kapasite":  343,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2709,
+        "ad":  "Millet Caddesi Açık Otoparkı",
+        "lat":  "41.01",
+        "lng":  "28.9461",
+        "kapasite":  60,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2787,
+        "ad":  "Cevizli Açık Otoparkı",
+        "lat":  "40.9179",
+        "lng":  "29.1712",
+        "kapasite":  100,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2793,
+        "ad":  "İspark Merter Katlı Otoparkı",
+        "lat":  "41.0097",
+        "lng":  "28.89",
+        "kapasite":  900,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2799,
+        "ad":  "Sultanbeyli Emir Caddesi Zemin Altı Otoparkı",
+        "lat":  "40.9707",
+        "lng":  "29.2606",
+        "kapasite":  130,
+        "ilce":  "SULTANBEYLİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2802,
+        "ad":  "Arnavutköy Zemin Altı Otoparkı",
+        "lat":  "41.1838",
+        "lng":  "28.7396",
+        "kapasite":  700,
+        "ilce":  "ARNAVUTKÖY",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2805,
+        "ad":  "Yenikapı Tünel Üstü Açık Otoparkı",
+        "lat":  "41.0029",
+        "lng":  "28.9534",
+        "kapasite":  700,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2808,
+        "ad":  "Kadıköy Yeni Salı Pazarı PD Katlı Otoparkı",
+        "lat":  "40.9969",
+        "lng":  "29.0486",
+        "kapasite":  1350,
+        "ilce":  "KADIKÖY",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2811,
+        "ad":  "Kağıthane Harmantepe Zemin Altı Otoparkı",
+        "lat":  "41.0816",
+        "lng":  "28.9907",
+        "kapasite":  200,
+        "ilce":  "KAĞITHANE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2816,
+        "ad":  "Şişli Rumeli Caddesi Metro Yanı 1",
+        "lat":  "41.0538",
+        "lng":  "28.9868",
+        "kapasite":  45,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  2820,
+        "ad":  "Bağcılar Yıldıztepe Katlı Otoparkı",
+        "lat":  "41.0294",
+        "lng":  "28.8556",
+        "kapasite":  350,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2822,
+        "ad":  "Esenler Menderes Parkı Zemin Altı Otoparkı",
+        "lat":  "41.0412",
+        "lng":  "28.8729",
+        "kapasite":  325,
+        "ilce":  "ESENLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2824,
+        "ad":  "Ataköy Metro Durağı Yanı PD Zemin Altı Otoparkı",
+        "lat":  "40.9904",
+        "lng":  "28.8456",
+        "kapasite":  150,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2838,
+        "ad":  "Hamidiye Mahallesi Katlı Otoparkı",
+        "lat":  "41.0949",
+        "lng":  "28.971",
+        "kapasite":  450,
+        "ilce":  "KAĞITHANE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2848,
+        "ad":  "Halkalı Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.0359",
+        "lng":  "28.7848",
+        "kapasite":  347,
+        "ilce":  "KÜÇÜKÇEKMECE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2850,
+        "ad":  "Eyüpsultan Akşemsettin Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.085",
+        "lng":  "28.9258",
+        "kapasite":  110,
+        "ilce":  "EYÜP",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2854,
+        "ad":  "Bülent Ecevit Kültür Merkezi Açık Otoparkı",
+        "lat":  "40.8852",
+        "lng":  "29.1967",
+        "kapasite":  277,
+        "ilce":  "KARTAL",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2855,
+        "ad":  "Şemsipaşa Açık Otoparkı",
+        "lat":  "41.0255",
+        "lng":  "29.0097",
+        "kapasite":  47,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2865,
+        "ad":  "Pendik Sahil Engelliler Merkez Önü",
+        "lat":  "40.8735",
+        "lng":  "29.233",
+        "kapasite":  100,
+        "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2866,
+        "ad":  "Büyük İstanbul Otogarı",
+        "lat":  "41.0402",
+        "lng":  "28.8942",
+        "kapasite":  1000,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2870,
+        "ad":  "Miniatürk Çadır Açık Otoparkı",
+        "lat":  "41.0594",
+        "lng":  "28.9501",
+        "kapasite":  250,
+        "ilce":  "BEYOĞLU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2873,
+        "ad":  "Bağcılar Göztepe Zemin Altı",
+        "lat":  "41.0567",
+        "lng":  "28.8355",
+        "kapasite":  120,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2882,
+        "ad":  "Küçüksu Kasrı Açık Otoparkı",
+        "lat":  "41.0789",
+        "lng":  "29.0657",
+        "kapasite":  98,
+        "ilce":  "BEYKOZ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2885,
+        "ad":  "Azapkapı Haliç Metro Otoparkı",
+        "lat":  "41.0245",
+        "lng":  "28.9691",
+        "kapasite":  80,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2892,
+        "ad":  "Bayrampaşa Altıntepsi Zemin  Altı Otoparkı",
+        "lat":  "41.0393",
+        "lng":  "28.9029",
+        "kapasite":  110,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2898,
+        "ad":  "Ümraniye Okan Sokak Zeminaltı Otoparkı",
+        "lat":  "41.0284",
+        "lng":  "29.0907",
+        "kapasite":  125,
+        "ilce":  "ÜMRANİYE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2905,
+        "ad":  "Çeliktepe Açık Otoparkı",
+        "lat":  "41.0843",
+        "lng":  "29.0056",
+        "kapasite":  200,
+        "ilce":  "KAĞITHANE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2909,
+        "ad":  "Bayrampaşa Atatürk Parkı  Zemin Altı Otoparkı",
+        "lat":  "41.0342",
+        "lng":  "28.9123",
+        "kapasite":  442,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2916,
+        "ad":  "Bağcılar Kent Meydanı PD Zemin Altı Otoparkı",
+        "lat":  "41.0339",
+        "lng":  "28.8556",
+        "kapasite":  1162,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2918,
+        "ad":  "Kadıköy Hasanpaşa Gazhane Katlı Otoparkı",
+        "lat":  "40.9972",
+        "lng":  "29.0428",
+        "kapasite":  310,
+        "ilce":  "KADIKÖY",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2920,
+        "ad":  "Yeşilce Zemin Altı Katlı Otoparkı",
+        "lat":  "41.0938",
+        "lng":  "29.0017",
+        "kapasite":  676,
+        "ilce":  "KAĞITHANE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2933,
+        "ad":  "Cemal Kamacı Spor Kompleksi Zemin Altı Otoparkı",
+        "lat":  "41.0536",
+        "lng":  "28.9575",
+        "kapasite":  510,
+        "ilce":  "KAĞITHANE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2948,
+        "ad":  "Suadiye Sahil Açık Otoparkı",
+        "lat":  "40.9562",
+        "lng":  "29.0797",
+        "kapasite":  70,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2960,
+        "ad":  "Büyükçekmece Metrobüs Durağı Yanı PD Zemin Altı Otopark",
+        "lat":  "41.0221",
+        "lng":  "28.624",
+        "kapasite":  448,
+        "ilce":  "BÜYÜKÇEKMECE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2965,
+        "ad":  "Bağcılar Çolakoğlu Zemin Altı Otoparkı",
+        "lat":  "41.0324",
+        "lng":  "28.8345",
+        "kapasite":  106,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2969,
+        "ad":  "Bahçelievler Devlet Hastanesi Yanı Katlı Otoparkı",
+        "lat":  "41.0072",
+        "lng":  "28.8442",
+        "kapasite":  740,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2971,
+        "ad":  "Gaziosmanpaşa Zemin Altı Otoparkı",
+        "lat":  "41.0796",
+        "lng":  "28.8858",
+        "kapasite":  285,
+        "ilce":  "GAZİOSMANPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2993,
+        "ad":  "Bahçelievler Cumhuriyet Zeminaltı Otoparkı",
+        "lat":  "41.0149",
+        "lng":  "28.859",
+        "kapasite":  663,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  2994,
+        "ad":  "Kirazlı Metro Durağı PD Açık Otoparkı",
+        "lat":  "41.033",
+        "lng":  "28.8429",
+        "kapasite":  112,
+        "ilce":  "BAĞCILAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2999,
+        "ad":  "Beyoğlu Gazhane Bostan Sokak 2",
+        "lat":  "41.0389",
+        "lng":  "28.9903",
+        "kapasite":  35,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  3011,
+        "ad":  "Esenler Menderes Metro İstasyonu Yanı",
+        "lat":  "41.0427",
+        "lng":  "28.8783",
+        "kapasite":  68,
+        "ilce":  "ESENLER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3019,
+        "ad":  "Pendik Meydan Zemin Altı Otoparkı",
+        "lat":  "40.8752",
+        "lng":  "29.2324",
+        "kapasite":  937,
+        "ilce":  "PENDİK",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3030,
+        "ad":  "Çekmeköy Metro PD Zemin Altı Otoparkı",
+        "lat":  "41.0147",
+        "lng":  "29.1886",
+        "kapasite":  175,
+        "ilce":  "ÇEKMEKÖY",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3036,
+        "ad":  "Bağcılar Devlet Hastanesi Yanı Zeminaltı Otoparkı",
+        "lat":  "41.0312",
+        "lng":  "28.8696",
+        "kapasite":  1310,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3051,
+        "ad":  "Bahçelievler Zafer Mh. Zeminaltı Otoparkı",
+        "lat":  "41.0036",
+        "lng":  "28.8351",
+        "kapasite":  200,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3053,
+        "ad":  "Güngören Nikah Dairesi Zemin Altı otoparkı",
+        "lat":  "41.0363",
+        "lng":  "28.8718",
+        "kapasite":  147,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3057,
+        "ad":  "Tuzla Sahil Zemin Altı Otoparkı",
+        "lat":  "40.8181",
+        "lng":  "29.3004",
+        "kapasite":  779,
+        "ilce":  "TUZLA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3063,
+        "ad":  "Dudullu Metro PD Zemin Altı Otoparkı",
+        "lat":  "41.0156",
+        "lng":  "29.1633",
+        "kapasite":  81,
+        "ilce":  "ÜMRANİYE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3068,
+        "ad":  "15 Temmuz Şehitler Meydanı Zeminaltı Otoparkı",
+        "lat":  "41.0246",
+        "lng":  "29.0915",
+        "kapasite":  1029,
+        "ilce":  "ÜMRANİYE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3071,
+        "ad":  "Bağcılar Emniyet Müdürlüğü Yanı Açık Otoparkı",
+        "lat":  "41.0353",
+        "lng":  "28.8598",
+        "kapasite":  100,
+        "ilce":  "BAĞCILAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3072,
+        "ad":  "Beyoğlu Örnektepe Zemin Altı Otoparkı",
+        "lat":  "41.0543",
+        "lng":  "28.9548",
+        "kapasite":  143,
+        "ilce":  "BEYOĞLU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3073,
+        "ad":  "Pendik Kemal Kalkuz Parkı Zemin Altı Otoparkı",
+        "lat":  "40.8885",
+        "lng":  "29.2427",
+        "kapasite":  224,
+        "ilce":  "PENDİK",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3074,
+        "ad":  "Küçük Çamlıca",
+        "lat":  "41.0204",
+        "lng":  "29.0653",
+        "kapasite":  129,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3082,
+        "ad":  "Rumeli Hisarı Sahil Yolu Otoparkı",
+        "lat":  "41.0854",
+        "lng":  "29.0568",
+        "kapasite":  20,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3087,
+        "ad":  "Atatürk Kent Ormanı Otoparkı",
+        "lat":  "41.136",
+        "lng":  "29.0262",
+        "kapasite":  200,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3127,
+        "ad":  "Küçükçekmece Cennet Mahallesi Meydan Zemin Altı Otoparkı",
+        "lat":  "40.9907",
+        "lng":  "28.783",
+        "kapasite":  456,
+        "ilce":  "KÜÇÜKÇEKMECE",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3152,
+        "ad":  "Mimar Sinan Zemin Altı Otoparkı",
+        "lat":  "41.0222",
+        "lng":  "29.0169",
+        "kapasite":  956,
+        "ilce":  "ÜSKÜDAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3173,
+        "ad":  "Hürriyet Mahallesi Zeminaltı Otoparkı",
+        "lat":  "41.0708",
+        "lng":  "28.8951",
+        "kapasite":  190,
+        "ilce":  "GAZİOSMANPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3175,
+        "ad":  "Bayrampaşa Spor Kompleksi Zemin Altı Otoparkı",
+        "lat":  "41.0446",
+        "lng":  "28.9106",
+        "kapasite":  205,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3184,
+        "ad":  "Çam Sokak 6",
+        "lat":  "41.0121",
+        "lng":  "28.8882",
+        "kapasite":  50,
+        "ilce":  "GÜNGÖREN",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  3185,
+        "ad":  "Zeytinburnu Sahil Cep Otoparkı",
+        "lat":  "40.9798",
+        "lng":  "28.8985",
+        "kapasite":  160,
+        "ilce":  "ZEYTİNBURNU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3187,
+        "ad":  "Bağcılar Hürriyet Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.0291",
+        "lng":  "28.8333",
+        "kapasite":  355,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3190,
+        "ad":  "Esenler Havaalanı Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.0562",
+        "lng":  "28.8674",
+        "kapasite":  610,
+        "ilce":  "ESENLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3193,
+        "ad":  "Maltepe Rıhtım Caddesi Açık Otoparkı",
+        "lat":  "40.9258",
+        "lng":  "29.1241",
+        "kapasite":  76,
+        "ilce":  "MALTEPE",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3201,
+        "ad":  "Altınboynuz Sosyal Tesisleri",
+        "lat":  "41.058",
+        "lng":  "28.9447",
+        "kapasite":  70,
+        "ilce":  "EYÜP",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3235,
+        "ad":  "Haliç Sosyal Tesisleri Otoparkı",
+        "lat":  "41.0277",
+        "lng":  "28.9572",
+        "kapasite":  60,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3236,
+        "ad":  "Bahçeşehir Gölet Açık Otoparkı",
+        "lat":  "41.0719",
+        "lng":  "28.6901",
+        "kapasite":  200,
+        "ilce":  "BAŞAKŞEHİR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3239,
+        "ad":  "Samatya Sahil Cep Otoparkı",
+        "lat":  "40.9954",
+        "lng":  "28.932",
+        "kapasite":  113,
+        "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3257,
+        "ad":  "Beykoz Sahil Cep Otoparkı",
+        "lat":  "41.1286",
+        "lng":  "29.0953",
+        "kapasite":  100,
+        "ilce":  "BEYKOZ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3261,
+        "ad":  "Bağcılar Yenimahalle Zemin Altı Otoparkı",
+        "lat":  "41.0425",
+        "lng":  "28.8395",
+        "kapasite":  525,
+        "ilce":  "BAĞCILAR",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3263,
+        "ad":  "Piyalepaşa Meydanı Zemin Altı Otoparkı",
+        "lat":  "41.0445",
+        "lng":  "28.9674",
+        "kapasite":  560,
+        "ilce":  "BEYOĞLU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3268,
+        "ad":  "Refik Saydam Caddesi 3",
+        "lat":  "41.032",
+        "lng":  "28.9736",
+        "kapasite":  55,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  3273,
+        "ad":  "Sarıyer Büyükdere Fidanlığı",
+        "lat":  "41.1548",
+        "lng":  "29.0268",
+        "kapasite":  160,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3296,
+        "ad":  "Gaziosmanpaşa Meydanı ve Yaşam Merkezi Zemin Altı Otoparkı",
+        "lat":  "41.0606",
+        "lng":  "28.9093",
+        "kapasite":  202,
+        "ilce":  "GAZİOSMANPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3299,
+        "ad":  "Sariyer Ayazağa Mah Vadi İstanbul Önü Açık Otoparkı",
+        "lat":  "41.1106",
+        "lng":  "28.9881",
+        "kapasite":  100,
+        "ilce":  "SARIYER",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3301,
+        "ad":  "Bayrampaşa Kocatepe Mahallesi Zemin Altı Otoparkı",
+        "lat":  "41.0545",
+        "lng":  "28.8964",
+        "kapasite":  241,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3303,
+        "ad":  "Esenyurt Adile Naşit Bulvarı Zeminaltı Otoparkı",
+        "lat":  "41.0205",
+        "lng":  "28.6859",
+        "kapasite":  367,
+        "ilce":  "ESENYURT",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3306,
+        "ad":  "Kabataş Transfer Merkezi Binek Araç ve Turizm Otobüsleri Zemin Altı Otoparkı",
+        "lat":  "41.0336",
+        "lng":  "28.9923",
+        "kapasite":  160,
+        "ilce":  "BEYOĞLU",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3328,
+        "ad":  "4.Levent Servis ve Turizm Araçları Açık Otoparkı",
+        "lat":  "41.0841",
+        "lng":  "29.0054",
+        "kapasite":  300,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3332,
+        "ad":  "Tuzla Sahil Cep",
+        "lat":  "40.8168",
+        "lng":  "29.2992",
+        "kapasite":  50,
+        "ilce":  "TUZLA",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3382,
+        "ad":  "Bayrampaşa Şehit Kamil Balkan Zemin Altı Otoparkı",
+        "lat":  "41.0604",
+        "lng":  "28.9008",
+        "kapasite":  235,
+        "ilce":  "BAYRAMPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3400,
+        "ad":  "Şişhane Refik Saydam Caddesi 2 Yol Üstü Otoparkı 1",
+        "lat":  "41.0326",
+        "lng":  "28.9743",
+        "kapasite":  70,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  3401,
+        "ad":  "Giyimkent Tekstilkent Metro Zemin Altı PD Otoparkı",
+        "lat":  "41.0711",
+        "lng":  "28.8666",
+        "kapasite":  256,
+        "ilce":  "ESENLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3404,
+        "ad":  "Yenimahalle Metro Zemin Altı PD Otoparkı",
+        "lat":  "41.0839",
+        "lng":  "28.8926",
+        "kapasite":  114,
+        "ilce":  "GAZİOSMANPAŞA",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3406,
+        "ad":  "Yeşilpınar Metro Zemin Altı PD Otoparkı",
+        "lat":  "41.081",
+        "lng":  "28.9204",
+        "kapasite":  269,
+        "ilce":  "EYÜP",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3412,
+        "ad":  "5. Levent Gaziosmanpaşa Adliyesi Yanı Açık Otoparkı",
+        "lat":  "41.0927",
+        "lng":  "28.9494",
+        "kapasite":  250,
+        "ilce":  "EYÜP",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3434,
+        "ad":  "Kasımpaşa Sosyal Tesisler Otoparkı",
+        "lat":  "41.0296",
+        "lng":  "28.9673",
+        "kapasite":  60,
+        "ilce":  "BEYOĞLU",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3441,
+        "ad":  "Şişli Kuştepe Zemin Altı Otoparkı",
+        "lat":  "41.072",
+        "lng":  "28.9919",
+        "kapasite":  430,
+        "ilce":  "ŞİŞLİ",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3445,
+        "ad":  "Kadıköy Uzunçayır PD Açık Otoparkı",
+        "lat":  "40.9982",
+        "lng":  "29.0569",
+        "kapasite":  70,
+        "ilce":  "KADIKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  3447,
+        "ad":  "Bahçelievler 23 Nisan Milli Egemenlik Zeminaltı Otoparkı",
+        "lat":  "40.9988",
+        "lng":  "28.8472",
+        "kapasite":  732,
+        "ilce":  "BAHÇELİEVLER",
+        "tur":  "KAPALI OTOPARK"
+    },
+    {
+        "id":  3479,
+        "ad":  "Beşiktaş Halk Pazarı Açık Otoparkı",
+        "lat":  "41.0496",
+        "lng":  "29.0004",
+        "kapasite":  170,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    }
+]
