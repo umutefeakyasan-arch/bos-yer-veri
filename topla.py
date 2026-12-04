@@ -2,6 +2,7 @@ import csv
 import json
 import os
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -9,11 +10,29 @@ URL = "https://api.ibb.gov.tr/ispark/Park"
 TR = timezone(timedelta(hours=3))
 
 
+def indir():
+    son = None
+    for deneme in range(3):
+        try:
+            istek = urllib.request.Request(
+                URL,
+                headers={
+                    "User-Agent": "Mozilla/5.0 (compatible; bos-yer-veri)",
+                    "Accept": "application/json",
+                },
+            )
+            with urllib.request.urlopen(istek, timeout=60) as r:
+                return json.loads(r.read().decode("utf-8"))
+        except Exception as e:
+            son = e
+            print(f"Deneme {deneme + 1} basarisiz: {e}")
+            time.sleep(10)
+    raise son
+
+
 def main():
-    istek = urllib.request.Request(URL, headers={"User-Agent": "bos-yer-veri-toplayici"})
     try:
-        with urllib.request.urlopen(istek, timeout=30) as r:
-            parklar = json.loads(r.read().decode("utf-8"))
+        parklar = indir()
     except Exception as e:
         print("Veri alinamadi:", e)
         return 1
