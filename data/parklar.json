@@ -216,6 +216,15 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
+        "id":  905,
+        "ad":  "Eyüp Pierloti Caddesi 2",
+        "lat":  "41.0542",
+        "lng":  "28.933",
+        "kapasite":  40,
+        "ilce":  "EYÜP",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
         "id":  974,
         "ad":  "Yeşilköy Marina 1",
         "lat":  "40.9576",
@@ -302,15 +311,6 @@
         "lat":  "41.0514",
         "lng":  "29.0165",
         "kapasite":  500,
-        "ilce":  "BEŞİKTAŞ",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
-        "id":  1138,
-        "ad":  "Levent Metro Yer Altı Otoparkı",
-        "lat":  "41.0811",
-        "lng":  "29.0105",
-        "kapasite":  100,
         "ilce":  "BEŞİKTAŞ",
         "tur":  "AÇIK OTOPARK"
     },
@@ -1050,6 +1050,15 @@
         "lng":  "29.2538",
         "kapasite":  300,
         "ilce":  "PENDİK",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2243,
+        "ad":  "Avcılar Denizköşkler Toplantı ve Davet Salonu Açık Otoparkı",
+        "lat":  "40.9746",
+        "lng":  "28.7435",
+        "kapasite":  200,
+        "ilce":  "AVCILAR",
         "tur":  "AÇIK OTOPARK"
     },
     {
