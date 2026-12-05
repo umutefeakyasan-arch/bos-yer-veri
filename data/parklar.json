@@ -1854,15 +1854,6 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
-        "id":  3185,
-        "ad":  "Zeytinburnu Sahil Cep Otoparkı",
-        "lat":  "40.9798",
-        "lng":  "28.8985",
-        "kapasite":  160,
-        "ilce":  "ZEYTİNBURNU",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
         "id":  3187,
         "ad":  "Bağcılar Hürriyet Mahallesi Zemin Altı Otoparkı",
         "lat":  "41.0291",
