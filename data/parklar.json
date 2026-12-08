@@ -1458,15 +1458,6 @@
         "tur":  "AÇIK OTOPARK"
     },
     {
-        "id":  2865,
-        "ad":  "Pendik Sahil Engelliler Merkez Önü",
-        "lat":  "40.8735",
-        "lng":  "29.233",
-        "kapasite":  100,
-        "ilce":  "PENDİK",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
         "id":  2866,
         "ad":  "Büyük İstanbul Otogarı",
         "lat":  "41.0402",
