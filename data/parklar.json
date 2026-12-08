@@ -990,15 +990,6 @@
         "tur":  "AÇIK OTOPARK"
     },
     {
-        "id":  2201,
-        "ad":  "Beykoz Pazar Yeri Açık Otoparkı",
-        "lat":  "41.1401",
-        "lng":  "29.0863",
-        "kapasite":  1000,
-        "ilce":  "BEYKOZ",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
         "id":  2207,
         "ad":  "Cengiz Topel Yer Altı Katlı Otoparkı",
         "lat":  "41.0588",
@@ -1464,6 +1455,15 @@
         "lng":  "29.0097",
         "kapasite":  47,
         "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2865,
+        "ad":  "Pendik Sahil Engelliler Merkez Önü",
+        "lat":  "40.8735",
+        "lng":  "29.233",
+        "kapasite":  100,
+        "ilce":  "PENDİK",
         "tur":  "AÇIK OTOPARK"
     },
     {
