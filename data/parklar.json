@@ -603,6 +603,15 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
+        "id":  1508,
+        "ad":  "Çiroz Yeşilköy Halk Pazarı",
+        "lat":  "40.9628",
+        "lng":  "28.8129",
+        "kapasite":  471,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
         "id":  1522,
         "ad":  "Ebu Suut Caddesi 1",
         "lat":  "41.0128",
@@ -987,6 +996,15 @@
         "lng":  "28.9519",
         "kapasite":  4023,
         "ilce":  "FATİH",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2201,
+        "ad":  "Beykoz Pazar Yeri Açık Otoparkı",
+        "lat":  "41.1401",
+        "lng":  "29.0863",
+        "kapasite":  1000,
+        "ilce":  "BEYKOZ",
         "tur":  "AÇIK OTOPARK"
     },
     {
@@ -1455,6 +1473,15 @@
         "lng":  "29.0097",
         "kapasite":  47,
         "ilce":  "ÜSKÜDAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
+        "id":  2865,
+        "ad":  "Pendik Sahil Engelliler Merkez Önü",
+        "lat":  "40.8735",
+        "lng":  "29.233",
+        "kapasite":  100,
+        "ilce":  "PENDİK",
         "tur":  "AÇIK OTOPARK"
     },
     {
