@@ -990,15 +990,6 @@
         "tur":  "AÇIK OTOPARK"
     },
     {
-        "id":  2201,
-        "ad":  "Beykoz Pazar Yeri Açık Otoparkı",
-        "lat":  "41.1401",
-        "lng":  "29.0863",
-        "kapasite":  1000,
-        "ilce":  "BEYKOZ",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
         "id":  2207,
         "ad":  "Cengiz Topel Yer Altı Katlı Otoparkı",
         "lat":  "41.0588",
