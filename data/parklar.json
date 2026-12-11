@@ -1053,6 +1053,15 @@
         "tur":  "AÇIK OTOPARK"
     },
     {
+        "id":  2243,
+        "ad":  "Avcılar Denizköşkler Toplantı ve Davet Salonu Açık Otoparkı",
+        "lat":  "40.9746",
+        "lng":  "28.7435",
+        "kapasite":  200,
+        "ilce":  "AVCILAR",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
         "id":  2273,
         "ad":  "Beykoz Sosyal Tesisleri",
         "lat":  "41.1143",
