@@ -612,15 +612,6 @@
         "tur":  "KAPALI OTOPARK"
     },
     {
-        "id":  1528,
-        "ad":  "Kore Şehitleri Caddesi - Yüzbaşı Kaya Aldağon Sokak 1",
-        "lat":  "41.0719",
-        "lng":  "29.0139",
-        "kapasite":  40,
-        "ilce":  "ŞİŞLİ",
-        "tur":  "YOL ÜSTÜ"
-    },
-    {
         "id":  1529,
         "ad":  "Kore Şehitleri Caddesi - Yüzbaşı Kaya Aldağon Sokak 2",
         "lat":  "41.0723",
