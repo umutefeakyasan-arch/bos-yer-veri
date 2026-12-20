@@ -315,6 +315,15 @@
         "tur":  "AÇIK OTOPARK"
     },
     {
+        "id":  1138,
+        "ad":  "Levent Metro Yer Altı Otoparkı",
+        "lat":  "41.0811",
+        "lng":  "29.0105",
+        "kapasite":  100,
+        "ilce":  "BEŞİKTAŞ",
+        "tur":  "AÇIK OTOPARK"
+    },
+    {
         "id":  1189,
         "ad":  "İçerenköy Sebze Meyve Hali Otoparkı",
         "lat":  "40.9766",
