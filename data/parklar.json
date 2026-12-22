@@ -189,15 +189,6 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
-        "id":  778,
-        "ad":  "Çırağan Sarayı Yol Üstü 2",
-        "lat":  "41.0445",
-        "lng":  "29.0156",
-        "kapasite":  40,
-        "ilce":  "BEŞİKTAŞ",
-        "tur":  "YOL ÜSTÜ"
-    },
-    {
         "id":  782,
         "ad":  "Cihangir Caddesi 2",
         "lat":  "41.0319",
