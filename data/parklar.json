@@ -243,15 +243,6 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
-        "id":  1005,
-        "ad":  "Florya Havuzlu Bahçe",
-        "lat":  "40.9764",
-        "lng":  "28.7908",
-        "kapasite":  135,
-        "ilce":  "BAKIRKÖY",
-        "tur":  "AÇIK OTOPARK"
-    },
-    {
         "id":  1039,
         "ad":  "Öğretmen Evi",
         "lat":  "40.9723",
@@ -592,6 +583,15 @@
         "kapasite":  50,
         "ilce":  "BEYOĞLU",
         "tur":  "YOL ÜSTÜ"
+    },
+    {
+        "id":  1508,
+        "ad":  "Çiroz Yeşilköy Halk Pazarı",
+        "lat":  "40.9628",
+        "lng":  "28.8129",
+        "kapasite":  471,
+        "ilce":  "BAKIRKÖY",
+        "tur":  "AÇIK OTOPARK"
     },
     {
         "id":  1522,
