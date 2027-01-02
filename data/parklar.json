@@ -216,6 +216,15 @@
         "tur":  "YOL ÜSTÜ"
     },
     {
+        "id":  919,
+        "ad":  "Meclis-i Mebusan Yokuşu 1",
+        "lat":  "41.0324",
+        "lng":  "28.9884",
+        "kapasite":  34,
+        "ilce":  "BEYOĞLU",
+        "tur":  "YOL ÜSTÜ"
+    },
+    {
         "id":  974,
         "ad":  "Yeşilköy Marina 1",
         "lat":  "40.9576",
@@ -565,15 +574,6 @@
         "kapasite":  66,
         "ilce":  "KADIKÖY",
         "tur":  "AÇIK OTOPARK"
-    },
-    {
-        "id":  1505,
-        "ad":  "Dünya Sağlık Sokak 1",
-        "lat":  "41.0352",
-        "lng":  "28.988",
-        "kapasite":  50,
-        "ilce":  "BEYOĞLU",
-        "tur":  "YOL ÜSTÜ"
     },
     {
         "id":  1522,
